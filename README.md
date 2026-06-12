@@ -76,6 +76,7 @@ Welcome to stars ⭐ & comments 😀 & sharing :chart_with_upwards_trend: !!
 <!-- |![Star](https://img.shields.io/github/stars/xxx.svg?style=social&label=Star) <br> |-|-| [Github]() | - | -->
 |  Title  |   Venue  |   Date   |   Repo   | LeaderBoard|
 |:--------|:--------:|:--------:|:--------:|:--------:|
+|![Star](https://img.shields.io/github/stars/HATS-ICT/GameplayQA.svg?style=social&label=Star) <br> [**GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents**](https://arxiv.org/abs/2603.24329)|ACL|2026-03| [Github](https://github.com/HATS-ICT/GameplayQA) | [Project](https://hats-ict.github.io/gameplayqa/)|
 |![Star](https://img.shields.io/github/stars/OpenGVLab/Ask-Anything.svg?style=social&label=Star) <br> [**MVBench: A Comprehensive Multi-modal Video Understanding Benchmark**](https://arxiv.org/abs/2311.17005)|-|2023-12| [Github](https://github.com/OpenGVLab/Ask-Anything) |-|
 |![Star](https://img.shields.io/github/stars/llyx97/TempCompass.svg?style=social&label=Star) <br> [**TempCompass: Do Video LLMs Really Understand Videos?**](https://arxiv.org/abs/2403.00476)|ACL|2024-03| [Github](https://github.com/llyx97/TempCompass) |-|
 |![Star](https://img.shields.io/github/stars/BradyFU/Video-MME.svg?style=social&label=Star) <br> [**Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis**](https://arxiv.org/abs/2405.21075)|-|2024-06| [Github](https://github.com/BradyFU/Video-MME) |-|
