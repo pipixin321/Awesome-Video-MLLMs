@@ -17,6 +17,7 @@ Welcome to stars ⭐ & comments 😀 & sharing :chart_with_upwards_trend: !!
 #### General Works
 |  Title  |   Venue  |   Date   |   Code   |   Frames/FPS   |
 |:--------|:--------:|:--------:|:--------:|:--------:|
+|![Star](https://img.shields.io/github/stars/TaoLiveAIGC/TLive-Omni.svg?style=social&label=Star) <br> [**TLive-Omni: An Omni-Modal Understanding Model for E-Commerce Live Streaming**](https://arxiv.org/abs/2608.20958) | arXiv | 2026-08 | [Github](https://github.com/TaoLiveAIGC/TLive-Omni) | - |
 |![Star](https://img.shields.io/github/stars/OpenGVLab/InternVL.svg?style=social&label=Star) <br> [**InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency**](https://arxiv.org/pdf/2508.18265) | arXiv | 2025-08 | [Github](https://github.com/OpenGVLab/InternVL) | - |
 | **MiniCPM-V 4.5: A GPT-4o Level MLLM for Single Image, Multi Image and Video Understanding on Your Phone** | - | 2025-08 | [Github](https://github.com/OpenBMB/MiniCPM-o) | 10fps |
 | [**GLM-4.5V**](https://docs.bigmodel.cn/cn/guide/models/vlm/glm-4.5v) | Zhipu AI | 2025-08 | [API](https://open.bigmodel.cn/dev/api#glm-4-5v) | - |
